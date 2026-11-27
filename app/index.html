@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bargain Beacon — Black Friday Deal Finder</title>
+<meta name="description" content="Checked Black Friday and Cyber Monday deals: sale price, usual price, discount, store link and check time for every deal.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#/">&#9679; Bargain Beacon</a>
+    <nav class="nav"><a href="#/">All deals</a><a href="#/best">Best first</a><a href="#/new-lows">True new lows</a></nav>
+  </div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <p class="kicker">Black Friday &amp; Cyber Monday 2026</p>
+    <h1>Real deals, checked today.</h1>
+    <p class="lede">28 deals, checked at their stores on 27 November 2026. Every card shows the sale price, usual price, discount, a store link, a verdict on whether it is really a deal, and when and where the price was read.</p>
+    <p class="stats" id="stats"></p>
+  </section>
+  <section class="controls" aria-label="Find a deal">
+    <input id="q" type="search" placeholder="Search a product or store…" autocomplete="off" aria-label="Search deals">
+    <select id="cat" aria-label="Filter by category"></select>
+    <select id="store" aria-label="Filter by store"></select>
+    <select id="disc" aria-label="Filter by discount">
+      <option value="0">Any discount</option>
+      <option value="20">20% off or more</option>
+      <option value="30">30% off or more</option>
+      <option value="40">40% off or more</option>
+      <option value="50">50% off or more</option>
+    </select>
+    <select id="sort" aria-label="Sort deals">
+      <option value="score">Best deal first</option>
+      <option value="discount">Biggest % off</option>
+      <option value="saving">Biggest $ saving</option>
+      <option value="price-asc">Lowest price</option>
+      <option value="price-desc">Highest price</option>
+    </select>
+  </section>
+  <p class="count" id="count" role="status"></p>
+  <div id="app"></div>
+</main>
+<footer class="wrap foot">
+  <p>Prices in US dollars. Prices change fast on Black Friday — tap a card's store link to confirm the live price before you buy. All prices checked 27 Nov 2026; each card names where its price was read.</p>
+  <p>Method: a price counts as a <strong>True new low</strong> only when it beats every earlier price the source shows for that product; <strong>Strong price</strong> means a big cut on a product that rarely drops this far; <strong>Routine sale</strong> means the same cut shows up often.</p>
+</footer>
+</body>
+</html>
